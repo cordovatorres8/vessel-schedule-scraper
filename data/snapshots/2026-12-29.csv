@@ -1,0 +1,37 @@
+buque,viaje,servicio,origen,eta,etb,cutoff,estado
+MV Alpamayo,68N,Puente Panamá,Manzanillo (PA),2027-01-13 02:30,2027-01-13 14:30,2027-01-10 18:00,Confirmado
+MV Ampato,45S,Pacífico Sur,Valparaíso,2027-01-08 06:30,2027-01-08 14:30,2027-01-06 18:00,Confirmado
+MV Caral,73S,Pacífico Sur,Arica,2027-01-11 00:30,2027-01-11 08:30,2027-01-09 18:00,Confirmado
+MV Chavín,80N,Puente Panamá,Manzanillo (PA),2026-12-31 17:00,2026-12-31 23:00,2026-12-28 18:00,Confirmado
+MV Chicama,67S,Pacífico Sur,Valparaíso,2027-01-09 18:00,2027-01-09 22:00,2027-01-07 18:00,Confirmado
+MV Chimbote,19S,Norte Directo,Long Beach,2027-01-05 14:00,2027-01-05 20:00,2027-01-02 18:00,Confirmado
+MV Colca,59S,Norte Directo,Long Beach,2027-01-01 07:30,2027-01-01 15:30,2026-12-29 18:00,Confirmado
+MV Cotahuasi,61S,Pacífico Sur,Arica,2027-01-15 08:00,2027-01-15 16:00,2027-01-12 18:00,Confirmado
+MV Huallaga,46N,Puente Panamá,Balboa,2027-01-09 21:30,2027-01-10 09:30,2027-01-07 18:00,Confirmado
+MV Huarmey,33S,Pacífico Sur,Valparaíso,2027-01-01 15:30,2027-01-01 23:30,2026-12-30 18:00,Confirmado
+MV Huascarán,10N,Asia Andes Express,Shanghái,2027-01-12 21:00,2027-01-13 01:00,2027-01-09 18:00,Confirmado
+MV Ilo,95S,Pacífico Sur,Valparaíso,2027-01-05 12:30,2027-01-05 18:30,2027-01-02 18:00,Confirmado
+MV Kuélap,94N,Asia Andes Express,Ningbo,2027-01-08 22:30,2027-01-09 04:30,2027-01-05 18:00,Confirmado
+MV Lobitos,40N,Puente Panamá,Manzanillo (PA),2027-01-04 09:00,2027-01-04 13:00,2027-01-01 18:00,Confirmado
+MV Mantaro,53S,Norte Directo,Guayaquil,2027-01-02 05:00,2027-01-02 13:00,2026-12-30 18:00,Confirmado
+MV Marañón,32N,Asia Andes Express,Ningbo,2027-01-16 18:00,2027-01-17 02:00,2027-01-13 18:00,Confirmado
+MV Misti,38N,Asia Andes Express,Busan,2027-01-08 19:30,2027-01-08 23:30,2027-01-06 18:00,Confirmado
+MV Moray,18N,Puente Panamá,Balboa,2027-01-14 19:00,2027-01-15 01:00,2027-01-11 18:00,Confirmado
+MV Máncora,81S,Norte Directo,Guayaquil,2027-01-07 09:30,2027-01-07 17:30,2027-01-05 18:00,Confirmado
+MV Nazca,24N,Puente Panamá,Manzanillo (PA),2027-01-08 06:00,2027-01-08 10:00,2027-01-06 18:00,Confirmado
+MV Ollantay,25S,Norte Directo,Long Beach,2027-01-05 00:00,2027-01-05 08:00,2027-01-03 18:00,Confirmado
+MV Pachacámac,11S,Pacífico Sur,Arica,2027-01-03 17:30,2027-01-03 21:30,2027-01-01 18:00,Confirmado
+MV Paita,88N,Asia Andes Express,Shanghái,2027-01-14 15:00,2027-01-14 23:00,2027-01-11 18:00,Confirmado
+MV Paracas,17S,Pacífico Sur,Arica,2027-01-04 00:00,2027-01-04 04:00,2027-01-02 18:00,Confirmado
+MV Pisco,12N,Puente Panamá,Cartagena,2027-01-19 14:30,2027-01-19 20:30,2027-01-17 18:00,Confirmado
+MV Rímac,60N,Asia Andes Express,Busan,,,2027-01-05 18:00,Por confirmar
+MV Salkantay,52N,Puente Panamá,Balboa,2027-01-19 16:30,2027-01-19 20:30,2027-01-17 18:00,Confirmado
+MV Sechura,47S,Norte Directo,Guayaquil,2027-01-20 02:00,2027-01-20 08:00,2027-01-17 18:00,Confirmado
+MV Sipán,87S,Norte Directo,Lázaro Cárdenas,2027-01-17 11:00,2027-01-17 15:00,2027-01-14 18:00,Confirmado
+MV Supe,26N,Asia Andes Express,Shanghái,2027-01-10 18:00,2027-01-11 02:00,2027-01-07 18:00,Confirmado
+MV Titicaca,31S,Norte Directo,Long Beach,2027-01-04 05:00,2027-01-04 11:00,2027-01-01 18:00,Confirmado
+MV Tumbes,74N,Puente Panamá,Balboa,2027-01-12 15:00,2027-01-13 03:00,2027-01-10 18:00,Confirmado
+MV Ucayali,39S,Pacífico Sur,Arica,2026-12-31 15:00,2026-12-31 23:00,2026-12-29 18:00,Confirmado
+MV Vilcanota,66N,Asia Andes Express,Shanghái,2027-01-14 19:30,2027-01-14 23:30,2027-01-11 18:00,Confirmado
+MV Yauri,54N,Asia Andes Express,Busan,2027-01-02 18:30,2027-01-03 06:30,2026-12-31 18:00,Confirmado
+MV Yerupajá,75S,Norte Directo,Long Beach,2027-01-04 12:00,2027-01-04 16:00,2027-01-01 18:00,Confirmado
